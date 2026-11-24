@@ -129,6 +129,7 @@ public class FirePlace : MonoBehaviour
         PlayerController player = collision.GetComponent<PlayerController>();
         BoxFan boxfan = collision.GetComponent<BoxFan>();
         Boss boss = collision.GetComponent<Boss>();
+        PaperFan paperFan = collision.GetComponent<PaperFan>();
 
         // Border border = collision.GetComponent<Border>();
         // Tilemap tilemap = GetComponent<Tilemap>();
@@ -158,6 +159,8 @@ public class FirePlace : MonoBehaviour
             //}
             
         }
+       
+
         if(player!= null)
         {
             player.PlayerDeath();

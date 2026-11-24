@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using System.Collections;
 using UnityEngine;
 
@@ -24,6 +25,12 @@ public class PaperFan : Boss
     public float timeBetweenSlowBullets;
     public float timeBetweenFastBullets;
     public Vector2 destinationPosition;
+    public Animator animator;
+    public float timeToOpenFan;
+    public float timeToCloseFan;
+
+    public GameObject marker;
+    public bool reactingToInjury;
   //  public EnemySpawn enemySpawn;
 
 
@@ -43,6 +50,9 @@ public class PaperFan : Boss
         timeBetweenFastBullets = 0.1f;
         airPushBackForce = 2.0f;
         numberOfAttacks = 3;
+        reactingToInjury = false;
+        timeToOpenFan = 0.5f;
+        timeToCloseFan = 0.5f;
 
     }
 
@@ -52,7 +62,7 @@ public class PaperFan : Boss
 
         playerDirection = playerRb.position - rb.position;
         
-        if (!attackOccurring)
+        if (!attackOccurring && !reactingToInjury)
         {
             //clockSprite.color = Color.white;
 
@@ -97,6 +107,11 @@ public class PaperFan : Boss
                     StartCoroutine(Swim());
                     break;
 
+                case 4:
+                    Debug.Log("Swim to Center");
+                    StartCoroutine(Swim(true));
+                    break;
+
 
 
             }
@@ -113,10 +128,22 @@ public class PaperFan : Boss
     }
     public void PickDestination()
     {
-        destinationPosition = new Vector2(Random.Range(enemySpawn.xMin + 0.2f, enemySpawn.xMax - 0.2f), Random.Range(enemySpawn.yMin + 0.2f, enemySpawn.yMax - 0.2f));
-        Debug.Log(destinationPosition);
-        fanDirection = rb.position - destinationPosition;
+        destinationPosition = new Vector2(Random.Range(enemySpawn.xMin + 0.3f, enemySpawn.xMax - 0.3f), Random.Range(enemySpawn.yMin + 0.3f, enemySpawn.yMax - 0.3f));
+       // Debug.Log(destinationPosition);
+        fanDirection = new Vector2(-(rb.position - destinationPosition).x, (rb.position - destinationPosition).y) ;
+      // Instantiate(marker, destinationPosition, this.transform.rotation);
 
+    }
+    public void InterruptAttacksAfterGettingHit()
+    {
+        if(reactingToInjury == false)
+        {
+            StopCoroutine(Swim());
+            StopCoroutine(FastBigGustsAttack());
+            StopCoroutine(SlowBigGustsAttack());
+            StartCoroutine(Swim(true));
+        }
+        
     }
 
    
@@ -126,8 +153,8 @@ public class PaperFan : Boss
         //fanDirection = new Vector2(playerPosition.x, playerPosition.y);\
         //fanDirection = new Vector2(firePoint.position.x, firePoint.position.y);
         
-        //rb.AddForce((-fanDirection + this.rb.position).normalized * airPushBackForce, ForceMode2D.Impulse);
-        rb.AddForce(-firePoint.localPosition.normalized * force, ForceMode2D.Impulse);
+        rb.AddForce((-firePoint.position + this.transform.position).normalized * airPushBackForce, ForceMode2D.Impulse);
+       // rb.AddForce(-firePoint.localPosition.normalized * force, ForceMode2D.Impulse);
 
     }
 
@@ -143,14 +170,23 @@ public class PaperFan : Boss
     }
     public IEnumerator SlowBigGustsAttack()
     {
+        //animator.set
         attackOccurring = true;
+        animator.SetTrigger("Open");
+        StartCoroutine(LookTowardsDirection(playerDirection, timeToOpenFan));
+        yield return new WaitForSeconds(timeToOpenFan);
         for (int i = 0; i < 3; i++)
         {
+            animator.SetTrigger("Gust");
             DetermineFirepointDirection(playerDirection);
             ShootBigAirBullet();
             yield return new WaitForSeconds(timeBetweenSlowBullets);
         }
-       /// yield return new WaitForSeconds(0.1f);
+        animator.SetTrigger("Close");
+        StartCoroutine(LookTowardsDirection(-playerDirection, timeToCloseFan));
+        yield return new WaitForSeconds(timeToCloseFan / 5f);
+        
+        /// yield return new WaitForSeconds(0.1f);
         attackOccurring = false;
 
 
@@ -159,8 +195,12 @@ public class PaperFan : Boss
     public IEnumerator FastBigGustsAttack()
     {
         attackOccurring = true;
+        animator.SetTrigger("Open");
+        StartCoroutine(LookTowardsDirection(playerDirection, timeToOpenFan));
+        yield return new WaitForSeconds(timeToOpenFan);
         for (int i = 0; i < 3; i++)
         {
+            animator.SetTrigger("Gust");
             DetermineFirepointDirection(playerDirection);
             ShootBigAirBullet();
             yield return new WaitForSeconds(timeBetweenFastBullets);
@@ -168,25 +208,68 @@ public class PaperFan : Boss
         yield return new WaitForSeconds(0.2f);
         for (int i = 0; i < 3; i++)
         {
+            animator.SetTrigger("Gust");
             DetermineFirepointDirection(playerDirection);
             ShootBigAirBullet();
             yield return new WaitForSeconds(timeBetweenFastBullets);
         }
-        yield return new WaitForSeconds(0.1f);
+        animator.SetTrigger("Close");
+        //StartCoroutine(LookTowardsPlayer());
+        StartCoroutine(LookTowardsDirection(-playerDirection, timeToCloseFan));
+        yield return new WaitForSeconds(0.4f);
+
         attackOccurring = false;
     }
-    public IEnumerator Swim()
+    public IEnumerator FasterBigGustsAttack()
     {
-        //needs to stop around the location it wants
         attackOccurring = true;
-        PickDestination();
-        for(int i = 0;i < 10;i++)
+        animator.SetTrigger("Open");
+        StartCoroutine(LookTowardsDirection(playerDirection,timeToOpenFan));
+        yield return new WaitForSeconds(timeToOpenFan);
+        for (int i = 0; i < 4; i++)
+        {
+            animator.SetTrigger("Gust");
+            for (int j = 0; j < 3; j++)
+            {
+               
+                DetermineFirepointDirection(playerDirection);
+                ShootBigAirBullet();
+                yield return new WaitForSeconds(timeBetweenFastBullets);
+            }
+            yield return new WaitForSeconds(0.12f);
+        }
+        animator.SetTrigger("Close");
+        StartCoroutine(LookTowardsDirection(-playerDirection, timeToCloseFan));
+        yield return new WaitForSeconds(0.4f);
+
+        reactingToInjury = false;
+        attackOccurring = false;
+    }
+
+    public IEnumerator Swim(bool swimToCenter = false)
+    {
+        
+        attackOccurring = true;
+        if(swimToCenter == true)
+        {
+            destinationPosition = new Vector2 (0, 0);
+        }
+        else
+        {
+            PickDestination();
+        }
+        
+        //needs to stop around the location it wants
+        animator.SetTrigger("Swim");
+
+        for (int i = 0;i < 10;i++)
         {
             Vector2 distanceFromDestination = rb.position - destinationPosition;
-            DetermineFirepointDirection(distanceFromDestination);
+            //DetermineFirepointDirection(distanceFromDestination);
+            StartCoroutine(LookTowardsDirection(distanceFromDestination, 0.1f));
             ShootSmallAirBullet();
 
-            if (distanceFromDestination.magnitude < 0.2f)
+            if (distanceFromDestination.magnitude < 0.3f)
             {
                 i = 10;
                 
@@ -194,15 +277,70 @@ public class PaperFan : Boss
             
             yield return new WaitForSeconds(0.1f);
         }
-        yield return new WaitForSeconds(0.2f);
-        attackOccurring = false;
+        if(swimToCenter == true)
+        {
+            StartCoroutine(FasterBigGustsAttack());
+        }
+        else
+        {
+            yield return new WaitForSeconds(0.2f);
+            attackOccurring = false;
+        }
+        
 
+    }
+    public IEnumerator LookTowardsDirection(Vector2 direction, float duration)
+    {
+        float elapsedTime = 0;
+        //float duration = timeToOpenFan;
+        float t;
+        int frames = (int) (duration / Time.fixedDeltaTime) - 1;
+        for (int i = 0; i < frames; i++)
+        {
+            float angleOfHandFan = (Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg) - 90;
+            t = elapsedTime / duration; 
+            this.transform.rotation = Quaternion.Lerp(this.transform.rotation, Quaternion.Euler(0,0,angleOfHandFan),t);
+            elapsedTime += Time.fixedDeltaTime;
+
+            yield return new WaitForFixedUpdate();
+        }
+            
     }
     public void DetermineFirepointDirection(Vector2 direction)
     {
+        /*
         float angleOfFirePoint = Mathf.Atan2(direction.y, direction.x);
         firePoint.rotation = Quaternion.Euler(0, 0, angleOfFirePoint * Mathf.Rad2Deg);
         firePoint.transform.localPosition = new Vector2(Mathf.Cos(angleOfFirePoint) * 0.5f, Mathf.Sin(angleOfFirePoint) * 0.5f);
+        */
+        
+        
+        float angleOfHandFan = Mathf.Atan2(direction.y, direction.x);
+       
+        this.transform.rotation = Quaternion.Euler(0, 0, (angleOfHandFan * Mathf.Rad2Deg)-90);
+        firePoint.rotation = Quaternion.Euler(0, 0, (angleOfHandFan * Mathf.Rad2Deg));
+       
+       
+        
+
+
+    }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        AirBullet bullet = collision.GetComponent<AirBullet>();
+        FirePlace fireplaceCollider = collision.GetComponentInParent<FirePlace>();
+
+        // Debug.Log("collision " + collision);
+       
+
+        if (fireplaceCollider != null)
+        {
+            
+            InterruptAttacksAfterGettingHit();
+            reactingToInjury = true;
+        }
+
+
     }
     //public override IEnumerator TurnSpriteRed()
     //{

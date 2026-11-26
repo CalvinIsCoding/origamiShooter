@@ -1,6 +1,8 @@
 using JetBrains.Annotations;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Rendering;
+using static UnityEngine.LowLevelPhysics2D.PhysicsShape;
 
 public class PaperFan : Boss
 {
@@ -31,12 +33,16 @@ public class PaperFan : Boss
 
     public GameObject marker;
     public bool reactingToInjury;
-  //  public EnemySpawn enemySpawn;
+    public Collider2D biggerColliderWhenFanIsOpen;
+    //  public EnemySpawn enemySpawn;
 
-
+    public ContactFilter2D contactFilter = new ContactFilter2D();
+    public float minimumDistanceFromFire;
 
     void Start()
     {
+        minimumDistanceFromFire = 0.2f;
+        biggerColliderWhenFanIsOpen.enabled = false;
         setUpForStartOfAttack = false;
         enemySpawn = FindAnyObjectByType<EnemySpawn>();
         playerController = FindAnyObjectByType<PlayerController>();
@@ -59,7 +65,7 @@ public class PaperFan : Boss
     // Update is called once per frame
     void FixedUpdate()
     {
-
+       // DetectFire();
         playerDirection = playerRb.position - rb.position;
         
         if (!attackOccurring && !reactingToInjury)
@@ -128,32 +134,43 @@ public class PaperFan : Boss
     }
     public void PickDestination()
     {
-        destinationPosition = new Vector2(Random.Range(enemySpawn.xMin + 0.3f, enemySpawn.xMax - 0.3f), Random.Range(enemySpawn.yMin + 0.3f, enemySpawn.yMax - 0.3f));
+        destinationPosition = new Vector2(Random.Range(enemySpawn.xMin + 0.3f, enemySpawn.xMax - 0.3f), Random.Range(enemySpawn.yMin + 0.4f, enemySpawn.yMax - 0.4f));
        // Debug.Log(destinationPosition);
         fanDirection = new Vector2(-(rb.position - destinationPosition).x, (rb.position - destinationPosition).y) ;
       // Instantiate(marker, destinationPosition, this.transform.rotation);
 
     }
-    public void InterruptAttacksAfterGettingHit()
+    public void InterruptAttacksAfterGettingHit(bool actuallyHurt = false)
     {
         if(reactingToInjury == false)
         {
             StopCoroutine(Swim());
             StopCoroutine(FastBigGustsAttack());
             StopCoroutine(SlowBigGustsAttack());
-            StartCoroutine(Swim(true));
+            StopCoroutine(LookTowardsDirection(new Vector2(0f,0f), 0.1f));
+
+            if(actuallyHurt == true)
+            {
+                StartCoroutine(Swim(true, true));
+            }
+            else
+            {
+                StartCoroutine(Swim(true, false));
+            }
+            
         }
         
     }
-
    
+
+
     public void PushBack(float force)
     {
 
         //fanDirection = new Vector2(playerPosition.x, playerPosition.y);\
         //fanDirection = new Vector2(firePoint.position.x, firePoint.position.y);
         
-        rb.AddForce((-firePoint.position + this.transform.position).normalized * airPushBackForce, ForceMode2D.Impulse);
+        rb.AddForce((-firePoint.position + this.transform.position).normalized * force, ForceMode2D.Impulse);
        // rb.AddForce(-firePoint.localPosition.normalized * force, ForceMode2D.Impulse);
 
     }
@@ -166,6 +183,11 @@ public class PaperFan : Boss
     public void ShootBigAirBullet()
     {
         Instantiate(bigAirBullet, firePoint.position, firePoint.rotation);
+        PushBack(airPushBackForce);
+    }
+    public void ShootBigAirBulletTriple()
+    {
+        Instantiate(bigAirBullet, firePoint.position, firePoint.rotation);
         PushBack(airPushBackForce/3f);
     }
     public IEnumerator SlowBigGustsAttack()
@@ -173,19 +195,22 @@ public class PaperFan : Boss
         //animator.set
         attackOccurring = true;
         animator.SetTrigger("Open");
+        biggerColliderWhenFanIsOpen.enabled = true;
         StartCoroutine(LookTowardsDirection(playerDirection, timeToOpenFan));
         yield return new WaitForSeconds(timeToOpenFan);
         for (int i = 0; i < 3; i++)
         {
             animator.SetTrigger("Gust");
             DetermineFirepointDirection(playerDirection);
+            yield return new WaitForSeconds(timeBetweenSlowBullets / 2f);
             ShootBigAirBullet();
-            yield return new WaitForSeconds(timeBetweenSlowBullets);
+            yield return new WaitForSeconds(timeBetweenSlowBullets/2f);
+            
         }
         animator.SetTrigger("Close");
         StartCoroutine(LookTowardsDirection(-playerDirection, timeToCloseFan));
         yield return new WaitForSeconds(timeToCloseFan / 5f);
-        
+        biggerColliderWhenFanIsOpen.enabled = false;
         /// yield return new WaitForSeconds(0.1f);
         attackOccurring = false;
 
@@ -196,57 +221,72 @@ public class PaperFan : Boss
     {
         attackOccurring = true;
         animator.SetTrigger("Open");
+        biggerColliderWhenFanIsOpen.enabled = true;
         StartCoroutine(LookTowardsDirection(playerDirection, timeToOpenFan));
         yield return new WaitForSeconds(timeToOpenFan);
+        //animator.SetTrigger("Gust");
+       // yield return new WaitForSeconds(timeBetweenSlowBullets / 2f);
         for (int i = 0; i < 3; i++)
         {
-            animator.SetTrigger("Gust");
+            
             DetermineFirepointDirection(playerDirection);
-            ShootBigAirBullet();
+            animator.SetTrigger("Faster Gust");
             yield return new WaitForSeconds(timeBetweenFastBullets);
+            ShootBigAirBulletTriple();
+            
         }
         yield return new WaitForSeconds(0.2f);
+        
+        
         for (int i = 0; i < 3; i++)
         {
-            animator.SetTrigger("Gust");
+            
             DetermineFirepointDirection(playerDirection);
-            ShootBigAirBullet();
+            animator.SetTrigger("Faster Gust");
+           
             yield return new WaitForSeconds(timeBetweenFastBullets);
+            ShootBigAirBulletTriple();
         }
         animator.SetTrigger("Close");
         //StartCoroutine(LookTowardsPlayer());
         StartCoroutine(LookTowardsDirection(-playerDirection, timeToCloseFan));
         yield return new WaitForSeconds(0.4f);
-
+        biggerColliderWhenFanIsOpen.enabled = false;
         attackOccurring = false;
     }
     public IEnumerator FasterBigGustsAttack()
     {
         attackOccurring = true;
         animator.SetTrigger("Open");
+        biggerColliderWhenFanIsOpen.enabled = true;
         StartCoroutine(LookTowardsDirection(playerDirection,timeToOpenFan));
         yield return new WaitForSeconds(timeToOpenFan);
         for (int i = 0; i < 4; i++)
         {
             animator.SetTrigger("Gust");
+            yield return new WaitForSeconds(timeBetweenSlowBullets / 4f);
             for (int j = 0; j < 3; j++)
             {
                
                 DetermineFirepointDirection(playerDirection);
-                ShootBigAirBullet();
+                
+                animator.SetTrigger("Faster Gust");
                 yield return new WaitForSeconds(timeBetweenFastBullets);
+                ShootBigAirBulletTriple();
             }
             yield return new WaitForSeconds(0.12f);
         }
         animator.SetTrigger("Close");
+        
         StartCoroutine(LookTowardsDirection(-playerDirection, timeToCloseFan));
         yield return new WaitForSeconds(0.4f);
+        biggerColliderWhenFanIsOpen.enabled = false;
 
         reactingToInjury = false;
         attackOccurring = false;
     }
 
-    public IEnumerator Swim(bool swimToCenter = false)
+    public IEnumerator Swim(bool swimToCenter = false, bool swimingFromInjury = false)
     {
         
         attackOccurring = true;
@@ -269,22 +309,28 @@ public class PaperFan : Boss
             StartCoroutine(LookTowardsDirection(distanceFromDestination, 0.1f));
             ShootSmallAirBullet();
 
-            if (distanceFromDestination.magnitude < 0.3f)
+            if (distanceFromDestination.magnitude < 0.35f && swimToCenter == false)
             {
                 i = 10;
                 
             }
+            else if(distanceFromDestination.magnitude < 0.2f && swimToCenter == true)
+            {
+                i = 10;
+            }
             
             yield return new WaitForSeconds(0.1f);
         }
-        if(swimToCenter == true)
+        if(swimToCenter == true && swimingFromInjury == true)
         {
             StartCoroutine(FasterBigGustsAttack());
         }
         else
         {
-            yield return new WaitForSeconds(0.2f);
+            yield return new WaitForSeconds(0.3f);
             attackOccurring = false;
+            
+           // reactingToInjury = false;
         }
         
 
@@ -336,11 +382,32 @@ public class PaperFan : Boss
         if (fireplaceCollider != null)
         {
             
-            InterruptAttacksAfterGettingHit();
+            InterruptAttacksAfterGettingHit(true);
             reactingToInjury = true;
         }
 
 
+    }
+    /*
+    public void DetectFire()
+    {
+        Collider2D[] nearEntity = new Collider2D[5];
+
+        int objectsDetected = Physics2D.OverlapCircle(rb.position, minimumDistanceFromFire, contactFilter, nearEntity);
+
+       
+        if(objectsDetected >= 1)
+        {
+            InterruptAttacksAfterGettingHit();
+            reactingToInjury = true;
+            Debug.Log("fan near fire");
+        }
+    }
+    */
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawSphere(rb.position, minimumDistanceFromFire);
     }
     //public override IEnumerator TurnSpriteRed()
     //{

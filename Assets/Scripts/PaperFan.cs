@@ -147,6 +147,7 @@ public class PaperFan : Boss
             StopCoroutine(Swim());
             StopCoroutine(FastBigGustsAttack());
             StopCoroutine(SlowBigGustsAttack());
+            StopCoroutine(FasterBigGustsAttack());
             StopCoroutine(LookTowardsDirection(new Vector2(0f,0f), 0.1f));
 
             if(actuallyHurt == true)
@@ -261,6 +262,7 @@ public class PaperFan : Boss
         biggerColliderWhenFanIsOpen.enabled = true;
         StartCoroutine(LookTowardsDirection(playerDirection,timeToOpenFan));
         yield return new WaitForSeconds(timeToOpenFan);
+        
         for (int i = 0; i < 4; i++)
         {
             animator.SetTrigger("Gust");
@@ -281,8 +283,8 @@ public class PaperFan : Boss
         StartCoroutine(LookTowardsDirection(-playerDirection, timeToCloseFan));
         yield return new WaitForSeconds(0.4f);
         biggerColliderWhenFanIsOpen.enabled = false;
-
         reactingToInjury = false;
+
         attackOccurring = false;
     }
 
@@ -314,7 +316,7 @@ public class PaperFan : Boss
                 i = 10;
                 
             }
-            else if(distanceFromDestination.magnitude < 0.2f && swimToCenter == true)
+            else if(distanceFromDestination.magnitude < 0.05f && swimToCenter == true)
             {
                 i = 10;
             }

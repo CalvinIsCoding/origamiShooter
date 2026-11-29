@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2789697411693779187, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1385720177143688674, guid: e1c4ea88f8a9c7f47a2ed83a59aab1e9, type: 3}
     - target: {fileID: 2789697411693779188, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
       propertyPath: m_Name
       value: Ex Variant 1 Bread

@@ -19194,14 +19194,14 @@ Transform:
   m_LocalScale: {x: 1.8058708, y: 0.47274768, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1406984671}
   - {fileID: 660244389}
   - {fileID: 584126469}
   - {fileID: 995034465}
+  - {fileID: 1821371185}
   - {fileID: 87462410}
+  - {fileID: 1406984671}
   - {fileID: 775502105}
   - {fileID: 269530004}
-  - {fileID: 1821371185}
   - {fileID: 209361146}
   - {fileID: 632494402}
   - {fileID: 1025632840}
@@ -19680,10 +19680,6 @@ PrefabInstance:
     - target: {fileID: 7046419356659749228, guid: 609232cf403cf704caba6915e9d80c4e, type: 3}
       propertyPath: m_Name
       value: Windmill
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046419356659749228, guid: 609232cf403cf704caba6915e9d80c4e, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576783740132123660, guid: 609232cf403cf704caba6915e9d80c4e, type: 3}
       propertyPath: m_LocalPosition.x

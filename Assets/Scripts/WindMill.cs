@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Drawing;
 using System.Linq;
 using UnityEngine;
 using static UnityEngine.LowLevelPhysics2D.PhysicsShape;
@@ -35,9 +36,21 @@ public class WindMill : Boss
     public bool invulernable;
     public bool dashAttackOccurring;
 
+    public float facingDirection;
+    public Animator FaceAnimator;
+    public Animator ArmsAnimator;
+    public Animator ArmsAuraAnimator;
+    public Animator BaseAnimator;
+
+    public float horizontalGunConstant;
+    public float verticalGunConstant;
+    public float gunPopoutTime;
+    public SpriteRenderer gunSprite;
+
 
     void Start()
     {
+        gunPopoutTime = 2f;
         dashAttackOccurring = false;
         minimumDistanceFromFire = 0.4f;
         shootingBreadCooldownTotalTime = 0.5f;
@@ -53,6 +66,9 @@ public class WindMill : Boss
         attackOccurring = false;
         numberOfDashes = 3;
         center = Vector2.zero;
+        facingDirection = 1;
+        //setting attack type here so that the mill doesn't use gun attack first
+        attackType = 1;
        //LayerMask mask = LayerMask.GetMask("FirePlace");
         //contactFilter.SetLayerMask(mask);
     }
@@ -69,9 +85,10 @@ public class WindMill : Boss
             shootingBreadCooldown = 0f;
         }
         */
-        
+        playerDirection = playerRb.position - rb.position;
+        DetermineFirepointDirection(playerDirection);
 
-
+        AssignAnimatorValues();
         if (!attackOccurring )
         {
             
@@ -90,7 +107,15 @@ public class WindMill : Boss
                
 
             }
-            attackType = Random.Range(1, 3);
+            if(numberOfBreadLoavesInHolster < 2)
+            {
+                attackType = 1;
+            }
+            else
+            {
+                attackType = Random.Range(1, 3);
+            }
+            
         }
 
         if (firePlace.cornerLit == false && delayTillCornerLight >= 1f)
@@ -123,6 +148,21 @@ public class WindMill : Boss
 
     }
 
+    public void AssignAnimatorValues()
+    {
+        /*
+       
+        ArmsAnimator;
+        ArmsAuraAnimator;
+        
+        */
+       
+        BaseAnimator.SetFloat("Horizontal", facingDirection);
+        FaceAnimator.SetFloat("Horizontal", facingDirection);
+        ArmsAnimator.SetFloat("Horizontal", facingDirection);
+        ArmsAuraAnimator.SetFloat("Horizontal", facingDirection);
+        Debug.Log("Mill Direction " + facingDirection);
+    }
     
     public void MillGrain()
     {
@@ -152,13 +192,14 @@ public class WindMill : Boss
     {
         float angleOfFirePoint = Mathf.Atan2(direction.y, direction.x);
         firePoint.rotation = Quaternion.Euler(0, 0, angleOfFirePoint * Mathf.Rad2Deg);
-        firePoint.transform.localPosition = new Vector2(Mathf.Cos(angleOfFirePoint) * 1f, Mathf.Sin(angleOfFirePoint) * 1f);
+        //I'm subtracting from the local position here to account for the off center sprite of the windmill
+        firePoint.transform.localPosition = new Vector2((Mathf.Cos(angleOfFirePoint) * horizontalGunConstant) - 1f,( Mathf.Sin(angleOfFirePoint) * verticalGunConstant)+ 1.5f);
     }
 
     private void OnDrawGizmos()
     {
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawSphere(rb.position, minimumDistanceFromFire);
+       // Gizmos.color = Color.yellow;
+      //  Gizmos.DrawSphere(rb.position, minimumDistanceFromFire);
     }
     public Vector2 DetermineDirection()
     {
@@ -167,6 +208,7 @@ public class WindMill : Boss
         int objectsDetected = Physics2D.OverlapCircle(rb.position, minimumDistanceFromFire, contactFilter, nearEntity);
 
         Vector2 direction = new Vector2(0,0);
+       
 
         //The box fan should try to avoid the fire
         if (objectsDetected > 0)
@@ -180,33 +222,33 @@ public class WindMill : Boss
         {
             direction = (playerRb.position - rb.position).normalized;
         }
-         /*
-        if (direction.magnitude > farFromPlayerDistance)
-        {
-            inDeadbandDistance = true;
-        }
-        else if (direction.magnitude < (farFromPlayerDistance - distanceDeadband))
-        {
-            inDeadbandDistance = false;
-        }
-        //I do this so the boss moves quickly towards the player when it is far away, and then blows air towards the player when it is close.
-        if (inDeadbandDistance || objectsDetected > 0)
-        {
-            angleOfFirePoint = Mathf.PI + Mathf.Atan2(direction.y, direction.x);
+        /*
+       if (direction.magnitude > farFromPlayerDistance)
+       {
+           inDeadbandDistance = true;
+       }
+       else if (direction.magnitude < (farFromPlayerDistance - distanceDeadband))
+       {
+           inDeadbandDistance = false;
+       }
+       //I do this so the boss moves quickly towards the player when it is far away, and then blows air towards the player when it is close.
+       if (inDeadbandDistance || objectsDetected > 0)
+       {
+           angleOfFirePoint = Mathf.PI + Mathf.Atan2(direction.y, direction.x);
 
-            // rb.rotation = angleOfFirePoint * (180 / Mathf.PI);
+           // rb.rotation = angleOfFirePoint * (180 / Mathf.PI);
 
-        }
+       }
 
-        else
-        {
-            angleOfFirePoint = Mathf.Atan2(direction.y, direction.x);
+       else
+       {
+           angleOfFirePoint = Mathf.Atan2(direction.y, direction.x);
 
-            // rb.rotation = angleOfFirePoint * (180 / Mathf.PI);
-        }
-         */
+           // rb.rotation = angleOfFirePoint * (180 / Mathf.PI);
+       }
+        */
 
-
+        facingDirection = direction.x;
         return direction;
     }
     public void Dash(Vector2 dashDirection, float force)
@@ -261,11 +303,37 @@ public class WindMill : Boss
     {
         Debug.Log("Bread Attack");
         attackOccurring = true;
+
+        float elapsedTime = 0;
+        gunSprite.enabled = true;
+        while (elapsedTime < gunPopoutTime)
+        {
+            elapsedTime += Time.deltaTime;
+            float t = elapsedTime / gunPopoutTime;
+            horizontalGunConstant = Mathf.Lerp(0.5f, 3f, t);
+            verticalGunConstant = Mathf.Lerp(0.5f, 5f, t);
+            
+            yield return null;
+        }
+        //these numbers were determined via trial and error.
+        horizontalGunConstant = 3f;
+        verticalGunConstant = 5f;
         for (int i = 0; i < numberOfBreadLoavesInHolster;i++)
         {
             ShootBread();
             yield return new WaitForSeconds(0.3f);
         }
+        elapsedTime = 0f;
+        while (elapsedTime < gunPopoutTime -1f)
+        {
+            elapsedTime += Time.deltaTime;
+            float t = elapsedTime / (gunPopoutTime-1);
+            horizontalGunConstant = Mathf.Lerp(3f, 0.5f, t);
+            verticalGunConstant = Mathf.Lerp(5f, 0.5f, t);
+            
+            yield return null;
+        }
+        gunSprite.enabled = false;
         attackOccurring = false;
 
     }

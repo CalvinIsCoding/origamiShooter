@@ -510,7 +510,7 @@ public class PlayerController : MonoBehaviour
             //SceneManager.LoadScene("Game End Screen");
 
             //play death animation
-
+            
             //set some value to true that causes the camera to zoom and tilt to the sticky note
             playerDead = true;
 

@@ -17,13 +17,13 @@ public class GetRidOfTimerDuringBossWave : MonoBehaviour
     {
         if (enemySpawn.wave[enemySpawn.waveNumber].bossWave == true)
         {
-            clock.enabled = false;
+            clock.gameObject.SetActive(false);
             Timer.enabled = false;
             Timer2.enabled = false;
         }
         else
         {
-            clock.enabled = true;
+            clock.gameObject.SetActive(true);
             Timer.enabled = true;
             Timer2.enabled = true;
         }

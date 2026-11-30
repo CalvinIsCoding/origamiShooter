@@ -324,7 +324,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f96e2e92e41563746bec642fb476812d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: 170
+  health: 100
   boss: {fileID: 7273940842674895035}
   deathEffect: {fileID: 0}
   rb: {fileID: 7273940842674895038}

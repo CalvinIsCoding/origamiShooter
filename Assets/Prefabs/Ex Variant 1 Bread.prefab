@@ -56,6 +56,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -1385720177143688674, guid: e1c4ea88f8a9c7f47a2ed83a59aab1e9, type: 3}
+    - target: {fileID: 2789697411693779187, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2789697411693779187, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2789697411693779187, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2789697411693779188, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
       propertyPath: m_Name
       value: Ex Variant 1 Bread
@@ -80,6 +92,10 @@ PrefabInstance:
       propertyPath: spawnEffect
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 3768618109727446638, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 924daccde9fde3644997be85c43326ac, type: 2}
     - target: {fileID: 7130781760039679771, guid: 7e6c76ea889c225408134450ceae6148, type: 3}
       propertyPath: m_IsTrigger
       value: 1

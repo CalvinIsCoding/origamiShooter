@@ -99,10 +99,10 @@ public class BoxFan : MonoBehaviour
 
         //Setting Overheat variables
         maxOverheat = 5f;
-        overHeating = false;
+        overHeating = true;
         coolDownFactor = 2f;
-        overHeatTime = 0f;
-        overHeatCounter = 0;
+        overHeatTime = 2f;
+        overHeatCounter = 10;
 
         //setting hit variables
         isRed = false;
@@ -113,6 +113,7 @@ public class BoxFan : MonoBehaviour
         defaultLayer = 0;
         angryFromHit = false;
 
+        OverHeat(overHeatCounter);
 
     }
 

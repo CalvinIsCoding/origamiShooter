@@ -128,6 +128,7 @@ public class PlayerController : MonoBehaviour
     public float fanSpriteAlpha;
 
     public GameObject WASDmovementDirection;
+    public SpriteRenderer WASDarrow;
     public float angleWalking;
 
     public GameObject airMovementDirection;
@@ -318,13 +319,19 @@ public class PlayerController : MonoBehaviour
             {
 
                 // characterRigidBody.velocity = new Vector2(moveHorizontal * movementSpeed * 0.707f, moveVertical * movementSpeed * 0.707f);
-                characterRigidBody.AddForce(new Vector2( moveHorizontal * playerInventory.baseSpeed * 0.707f,  moveVertical * playerInventory.baseSpeed * 0.707f));
+                characterRigidBody.AddForce(new Vector2(moveHorizontal * playerInventory.baseSpeed * 0.707f, moveVertical * playerInventory.baseSpeed * 0.707f));
+                WASDarrow.enabled = true;
+            }
+            else if (moveHorizontal == 0 && moveVertical == 0)
+            {
+                WASDarrow.enabled = false;
             }
 
             else
             {
                 //characterRigidBody.velocity = new Vector2(moveHorizontal * movementSpeed, moveVertical * movementSpeed);
                 characterRigidBody.AddForce(new Vector2(moveHorizontal * playerInventory.baseSpeed, moveVertical * playerInventory.baseSpeed));
+                WASDarrow.enabled = true;
             }
             determineWASDIndicatorDirection();
         }
@@ -632,17 +639,17 @@ public class PlayerController : MonoBehaviour
     }
     public void ShootAirBullet()
     {
-        /*
-        if (flameThrower.numberPurchased > 0)
+        
+        if (playerInventory.currentShopItems.Any(shopItem => shopItem is SoFlameThrower))
         {
             bullet = fireBulletPool.GetPooledObject();
         }
         else
         {
-            
+            bullet = airBulletPool.GetPooledObject();
         }
-        */
-        bullet = airBulletPool.GetPooledObject();
+        
+        
 
         if (bullet != null)
         {
@@ -749,7 +756,7 @@ public class PlayerController : MonoBehaviour
         Vector3 distanceBetweenDirectionMarkers;
         distanceBetweenDirectionMarkers = WASDmovementDirection.transform.localPosition - airMovementDirection.transform.localPosition;
        // Debug.Log("distance between Markers" + distanceBetweenDirectionMarkers.magnitude);
-        if (distanceBetweenDirectionMarkers.magnitude < 0.2f)
+        if (distanceBetweenDirectionMarkers.magnitude < 0.2f && WASDarrow.enabled == true)
         {
             totalMovementDirection.gameObject.SetActive(true);
             totalMovementDirection.transform.localPosition = airMovementDirection.transform.localPosition + distanceBetweenDirectionMarkers / 2f;
@@ -758,6 +765,8 @@ public class PlayerController : MonoBehaviour
             WASDmovementDirection.gameObject.SetActive(false);
             airMovementDirection.gameObject.SetActive(false);
         }
+    
+        
         else
         {
             totalMovementDirection.gameObject.SetActive(false);

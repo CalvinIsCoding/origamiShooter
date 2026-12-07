@@ -40,6 +40,9 @@ public class McPickThreeShop : MonoBehaviour
     public GameObject shopExplainer;
     public DoubleEdgedButton[] doubleEdgedButton = new DoubleEdgedButton[2];
     public int itemChoice;
+
+    public EnemySpawn enemySpawn;
+    public ShopItemSO flameThrower;
    
 
     void Start()
@@ -49,6 +52,10 @@ public class McPickThreeShop : MonoBehaviour
         //coinUI.text = "Coins: " + coins.ToString();
        // coinUI.text = "Coins: " + playerInventory.downgradesPurchased.ToString();
         shopExplainerSpawnedOnce = false;
+        enemySpawn = FindAnyObjectByType<EnemySpawn>();
+
+        ChooseItems();
+        LoadPanels();
 
         for (int i = 0; i < shopItemSO.Length; i++)
         {
@@ -56,14 +63,13 @@ public class McPickThreeShop : MonoBehaviour
             shopItemSO[i].numberPurchased = 0;
 
         }
-        ChooseItems();
-        LoadPanels();
         //CheckPurchaseable();
     }
 
     private void OnEnable()
     {
-      
+        enemySpawn = FindAnyObjectByType<EnemySpawn>();
+
         ChooseItems();
         LoadPanels();
         //coinUI.text = "Coins: " + playerInventory.downgradesPurchased.ToString();
@@ -119,17 +125,34 @@ public class McPickThreeShop : MonoBehaviour
         shopItemSO[2] = downgrades[Random.Range(0, downgrades.Count)];
         shopItemSO[3] = upgrades[Random.Range(0, upgrades.Count)];
         */
-        Debug.Log("Remaining Upgrades Before Equalizing " + remainingUpgrades.Count);
+        // Debug.Log("Remaining Upgrades Before Equalizing " + remainingUpgrades.Count);
         remainingUpgrades = upgrades.ToList();
-        Debug.Log("Remaining Upgrades After Equalizing " + remainingUpgrades.Count);
-        for (int i = 0; i < 3; i++)
+
+        if (enemySpawn.waveNumber == enemySpawn.lastWaveNumber) //Choose only flame thrower
         {
-            itemChoice = Random.Range(0, remainingUpgrades.Count);
-            Debug.Log("item choice " + itemChoice);
-            
-             shopItemSO[i] = remainingUpgrades[itemChoice];
-            remainingUpgrades.Remove(shopItemSO[i]);
+            for (int i = 0; i < 3; i++)
+            {
+                
+                Debug.Log("item choice " + itemChoice);
+
+                shopItemSO[i] = flameThrower;
+                //remainingUpgrades.Remove(shopItemSO[i]);
+            }
         }
+        else // choose all other items
+        {
+            for (int i = 0; i < 3; i++)
+            {
+                itemChoice = Random.Range(0, remainingUpgrades.Count);
+                Debug.Log("item choice " + itemChoice);
+
+                shopItemSO[i] = remainingUpgrades[itemChoice];
+                remainingUpgrades.Remove(shopItemSO[i]);
+            }
+        }
+        
+       // Debug.Log("Remaining Upgrades After Equalizing " + remainingUpgrades.Count);
+       
 
 
         

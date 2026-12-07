@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
+using UnityEngine.U2D;
 using UnityEngine.UIElements;
 
 public class Clock : MonoBehaviour
@@ -28,6 +29,9 @@ public class Clock : MonoBehaviour
     public FireMode fireMode;
     public bool enemyMode;
     public Light2D RedEyeLight;
+    public BossObject clockBossObject;
+    public int health;
+    public bool isRed;
 
 
     void Start()
@@ -39,6 +43,8 @@ public class Clock : MonoBehaviour
         cornerCoordinates[2] = new Vector3(1.5f, -0.7f, 0f);
         cornerCoordinates[3] = new Vector3(1.5f, 0.5f, 0f);
         fireMode = GameObject.FindAnyObjectByType<FireMode>();
+        health = clockBossObject.health;
+        isRed = false;
     }
     void OnEnable()
     {
@@ -174,14 +180,32 @@ public class Clock : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         PlayerController playerController = collision.GetComponent<PlayerController>();
+        FireBullet fireBullet = collision.GetComponent<FireBullet>();
 
         if (playerController != null)
         {
             playerController.PlayerDeath(false,5);
                 
         }
+        if (fireBullet != null)
+        {
+            clockSprite.color = Color.red;
+        }
         
     }
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+       
+        FireBullet fireBullet = collision.GetComponent<FireBullet>();
+
+         
+        if (fireBullet != null)
+        {
+            clockSprite.color = Color.white;
+        }
+
+    }
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
         PlayerController playerController = collision.gameObject.GetComponent<PlayerController>();
@@ -191,6 +215,57 @@ public class Clock : MonoBehaviour
             playerController.PlayerDeath(false,5);
 
         }
+
+    }
+    public void TakeDamage(int damage)
+    {
+        health -= damage;
+        // otherSoundBoxFanAudioSource.PlayOneShot(injuryBoxFanAudio);
+
+
+        if (health <= 0)
+        {
+
+            Die();
+        }
+        else
+        {
+          //  StartCoroutine(TurnSpriteRed());
+          
+        }
+        
+    }
+    
+    public IEnumerator TurnSpriteRed()
+    {
+        clockSprite.color = Color.red;
+        //Time.timeScale = 0.8f;
+       // Time.timeScale = timeSlowDown;
+        isRed = true;
+        //soundSource.pitch = Random.Range(0.80f, 1.20f);
+
+        //soundSource.PlayOneShot(injuryBoxFanAudio, 0.5f);
+        //StartCoroutine(screenEffects.ShakeJolt());
+        //angryFromHit = true;
+        yield return new WaitForEndOfFrame();
+        //Time.timeScale = 1f;
+        isRed = false;
+        if (clockSprite != null)
+        {
+            clockSprite.color = new Color(1f, 1f, 1f, 1f);
+        }
+        
+
+
+    }
+    
+
+    public void Die()
+    {
+        clockBossObject.bossIsDead = true;
+        // playerInventory.coinsBeforeMultiplier = playerInventory.coinsBeforeMultiplier + wavesSaved + 1;
+
+        Destroy(this.gameObject, 0.1f); //timer is here so that when turnspritered() is called, the timescale doesn't get stuck on 0.5f
 
     }
 

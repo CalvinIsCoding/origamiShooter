@@ -30,9 +30,9 @@ public class FireBullet : MonoBehaviour
         //Destroy(fireBullet, 1.0f);
         //Object Pooling
 
-        knockBack = 15f + (fanBlades.numberPurchased * fanBlades.modifier);
+       // knockBack = 15f + (fanBlades.numberPurchased * fanBlades.modifier);
         shrinkTime = 0.5f;
-        DefaultfireBulletScale = 0.4f + (biggerfire.numberPurchased * biggerfire.modifier);
+        DefaultfireBulletScale = 0.4f;
         currentfireBulletScale = DefaultfireBulletScale;
         StartCoroutine(ShrinkBullets());
         StartCoroutine(DeactivateBullets());
@@ -49,6 +49,7 @@ public class FireBullet : MonoBehaviour
         EnemyProjectile enemyProjectile = collision.GetComponent<EnemyProjectile>();
         FireBullet collidedBullet = collision.GetComponent<FireBullet>();
         Boss boss = collision.GetComponent<Boss>();
+        Clock clock = collision.GetComponent<Clock>();
 
         if (myWall != null)
         {
@@ -71,6 +72,10 @@ public class FireBullet : MonoBehaviour
         if ( boss != null )
         {
             boss.TakeDamage(1);
+        }
+        if ( clock != null)
+        {
+            clock.TakeDamage(1);
         }
         
         if (enemyProjectile != null)
@@ -99,7 +104,7 @@ public class FireBullet : MonoBehaviour
         {
             //Instantiate(source, fireBullet.transform.position, fireBullet.transform.rotation);
             //Destroy(bullet);
-            //fireBullet.SetActive(false);
+            fireBullet.SetActive(false);
             //fireBulletSprite.enabled = false;
         }
 

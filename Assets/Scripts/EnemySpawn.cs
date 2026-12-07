@@ -75,9 +75,16 @@ public class EnemySpawn : MonoBehaviour
     public int shopSpawnsEveryXWaves;
 
     public EnemyStats enemyStats;
+    public float lastWaveShopDelay;
+    public float timeElapsedSinceLastWave;
+    public int lastWaveNumber = 0;
+
+    
 
     void Start()
     {
+        timeElapsedSinceLastWave = 0f;
+        lastWaveShopDelay = 15f;
         bossWaitTime = 5f;
         /*  enemyTypeSpawnChances[0] = paperPlaneSpawnChance;
           enemyTypeSpawnChances[1] = redPlaneSpawnChance;
@@ -187,6 +194,17 @@ public class EnemySpawn : MonoBehaviour
             timeBetweenSpawns = wave[waveNumber].spawnRate;
             Debug.Log("time between Spawns" + timeBetweenSpawns);
             lastWave = waveNumber;
+        }
+
+        if(waveNumber == lastWaveNumber && !shopSpawned)
+        {
+            timeElapsedSinceLastWave += Time.deltaTime;
+            if (timeElapsedSinceLastWave > lastWaveShopDelay)
+            {
+                SpawnShop();
+                shopSpawned = true;
+            }
+
         }
 
 
@@ -335,6 +353,7 @@ public class EnemySpawn : MonoBehaviour
         Instantiate(shop, shopSpawn, Quaternion.identity);
         shopSpawned = true;
     }
+    
     
    
     

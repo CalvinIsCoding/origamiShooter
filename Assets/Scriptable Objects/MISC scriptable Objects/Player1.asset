@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   title: Player 1
   coins: 0
-  lives: 35
-  coinsBeforeMultiplier: 0
+  lives: 2
+  coinsBeforeMultiplier: 277
   multiplier: 0
   multiplierMultiplier: 1
   multiplierAdder: 0
@@ -47,8 +47,12 @@ MonoBehaviour:
   BulletShrinkTimeDefault: 0.5
   backBulletSizeDefault: 0.3
   fireSwitchMagnetStrengthDefault: 1
-  currentModifiers: []
-  currentShopItems: []
+  currentModifiers:
+  - rid: -2
+  currentShopItems:
+  - {fileID: 11400000, guid: 8de77361b7d759b40a43441e69ec84a3, type: 2}
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }

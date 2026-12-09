@@ -87,7 +87,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6655656582545523704, guid: b58879fe02448414ea5afce4145b8566, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.5176471}
+  m_Color: {r: 0.8204432, g: 0.9716981, b: 0.97010225, a: 0.5176471}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -110,7 +110,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   airBullet: {fileID: 4723579007483652302}
   rb: {fileID: 4871123594632785633}
-  speed: 5
+  speed: 1
   bulletEnemy: {fileID: 4723579007483652302}
   source: {fileID: 4152795769166717473, guid: 470aedd6ec861f54f9f3294adb040d04, type: 3}
   bulletDamage: 100
@@ -121,6 +121,9 @@ MonoBehaviour:
   universalTimers: {fileID: 11400000, guid: 29301e4bdc700f549b1e953891ab0a16, type: 2}
   playerInventory: {fileID: 11400000, guid: eabdbcf78547cb74a9f7a6f97205755a, type: 2}
   airBulletSprite: {fileID: 4723579007483652275}
+  DefaultAirBulletScale: 0
+  currentAirBulletScale: 0
+  shrinkTime: 0
   bulletLivingTime: 0
 --- !u!58 &4723579007483652301
 CircleCollider2D:

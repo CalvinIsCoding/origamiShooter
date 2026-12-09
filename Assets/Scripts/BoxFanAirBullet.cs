@@ -54,7 +54,7 @@ public class BoxFanAirBullet: MonoBehaviour
         {
             // 
             enemy.Push(knockBack / 2f,rb,boxFanAirBullet, rb.linearVelocity);
-            Destroy(boxFanAirBullet);
+           // Destroy(boxFanAirBullet);
 
         }
 

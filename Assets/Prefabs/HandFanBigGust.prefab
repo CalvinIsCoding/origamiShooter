@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -5981891670287354416, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: bd61ac7f1948af245a0be76fa1d1002f, type: 2}
     - target: {fileID: 546177069729672151, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: knockBack
       value: 8
@@ -18,23 +22,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652274, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.6
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652274, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.6
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652274, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_LocalScale.z
-      value: 4
+      value: 5.333333
       objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652274, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.1023017
+      value: 1.1462975
       objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652274, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.5048347
+      value: -0.3859406
       objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652274, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_LocalPosition.z
@@ -73,15 +77,81 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652275, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+      propertyPath: m_Size.x
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4723579007483652275, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+      propertyPath: m_Size.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4723579007483652275, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 7482667652216324306, guid: c258958cc40a62a41bfb9d397e926022, type: 3}
+      objectReference: {fileID: 5474629572064923452, guid: 2ff10cc27a682f642ae58feb33534a68, type: 3}
+    - target: {fileID: 4723579007483652275, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+      propertyPath: m_Color.b
+      value: 0.6949537
+      objectReference: {fileID: 0}
+    - target: {fileID: 4723579007483652275, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+      propertyPath: m_Color.g
+      value: 0.69495374
+      objectReference: {fileID: 0}
+    - target: {fileID: 4723579007483652275, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+      propertyPath: m_Color.r
+      value: 0.9150943
+      objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652302, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
       propertyPath: m_Name
       value: HandFanBigGust
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4723579007483652301, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4723579007483652302, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 130687279100330059}
   m_SourcePrefab: {fileID: 100100000, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+--- !u!1 &3321720983056667723 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4723579007483652302, guid: eb1dbcd2c8cb71d4a98d022ae853c561, type: 3}
+  m_PrefabInstance: {fileID: 8040220242523454597}
+  m_PrefabAsset: {fileID: 0}
+--- !u!70 &130687279100330059
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3321720983056667723}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.053472444, y: -0.02550412}
+  m_Size: {x: 0.4719518, y: 0.89405304}
+  m_Direction: 0

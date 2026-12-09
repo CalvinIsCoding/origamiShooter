@@ -48,6 +48,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4723579007483652275, guid: 7b7a93f8463ce09489bcde970e625cf4, type: 3}
+      propertyPath: m_Color.b
+      value: 0.972549
+      objectReference: {fileID: 0}
+    - target: {fileID: 4723579007483652275, guid: 7b7a93f8463ce09489bcde970e625cf4, type: 3}
+      propertyPath: m_Color.g
+      value: 0.85425675
+      objectReference: {fileID: 0}
+    - target: {fileID: 4723579007483652275, guid: 7b7a93f8463ce09489bcde970e625cf4, type: 3}
+      propertyPath: m_Color.r
+      value: 0.81960785
+      objectReference: {fileID: 0}
     - target: {fileID: 4723579007483652302, guid: 7b7a93f8463ce09489bcde970e625cf4, type: 3}
       propertyPath: m_Name
       value: Back BulletPrefab

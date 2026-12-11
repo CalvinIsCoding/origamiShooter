@@ -1,0 +1,1500 @@
+fileFormatVersion: 2
+guid: c45d06563322a934ba9b576c52d77714
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6395762684919033212
+    second: Clock Death Animation_0
+  - first:
+      213: 3932356407111970690
+    second: Clock Death Animation_1
+  - first:
+      213: -4819952663511053821
+    second: Clock Death Animation_2
+  - first:
+      213: 2096344295933917774
+    second: Clock Death Animation_3
+  - first:
+      213: 4776118589697202484
+    second: Clock Death Animation_4
+  - first:
+      213: -7829737343311418212
+    second: Clock Death Animation_5
+  - first:
+      213: -1926215704250289775
+    second: Clock Death Animation_6
+  - first:
+      213: 7032387907291865699
+    second: Clock Death Animation_7
+  - first:
+      213: 6897843485626605277
+    second: Clock Death Animation_8
+  - first:
+      213: 4557103135649826343
+    second: Clock Death Animation_9
+  - first:
+      213: -4115829334084852999
+    second: Clock Death Animation_10
+  - first:
+      213: 8155135855790078897
+    second: Clock Death Animation_11
+  - first:
+      213: 6604183338023269628
+    second: Clock Death Animation_12
+  - first:
+      213: -7819500219527109754
+    second: Clock Death Animation_13
+  - first:
+      213: -766768702511101813
+    second: Clock Death Animation_14
+  - first:
+      213: -427781641170759916
+    second: Clock Death Animation_15
+  - first:
+      213: 470811109232855384
+    second: Clock Death Animation_16
+  - first:
+      213: 5465796529805971942
+    second: Clock Death Animation_17
+  - first:
+      213: 5030370357678846373
+    second: Clock Death Animation_18
+  - first:
+      213: -2688901781008448778
+    second: Clock Death Animation_19
+  - first:
+      213: 3033397029396268479
+    second: Clock Death Animation_20
+  - first:
+      213: 4760327646134342664
+    second: Clock Death Animation_21
+  - first:
+      213: 6676610412736470561
+    second: Clock Death Animation_22
+  - first:
+      213: -3851149754793689686
+    second: Clock Death Animation_23
+  - first:
+      213: -2797519402405418360
+    second: Clock Death Animation_24
+  - first:
+      213: 5944708001289539134
+    second: Clock Death Animation_25
+  - first:
+      213: 76414216426684898
+    second: Clock Death Animation_26
+  - first:
+      213: -1748577562034090394
+    second: Clock Death Animation_27
+  - first:
+      213: -2553372415329294139
+    second: Clock Death Animation_28
+  - first:
+      213: 6574622941176159568
+    second: Clock Death Animation_29
+  - first:
+      213: -4487873225131269376
+    second: Clock Death Animation_30
+  - first:
+      213: 9019817139969402505
+    second: Clock Death Animation_31
+  - first:
+      213: 3923554816917946499
+    second: Clock Death Animation_32
+  - first:
+      213: -6237308327954215977
+    second: Clock Death Animation_33
+  - first:
+      213: 4307424041517591157
+    second: Clock Death Animation_34
+  - first:
+      213: 3353366786841799536
+    second: Clock Death Animation_35
+  - first:
+      213: -5730028789840507898
+    second: Clock Death Animation_36
+  - first:
+      213: -7147920771036589846
+    second: Clock Death Animation_37
+  - first:
+      213: 1350163414734905410
+    second: Clock Death Animation_38
+  - first:
+      213: 6980166832644306409
+    second: Clock Death Animation_39
+  - first:
+      213: 4103087803386090494
+    second: Clock Death Animation_40
+  - first:
+      213: -5849701161580882200
+    second: Clock Death Animation_41
+  - first:
+      213: 3784511427888015173
+    second: Clock Death Animation_42
+  - first:
+      213: 1000895771933004417
+    second: Clock Death Animation_43
+  - first:
+      213: -5138430728218657982
+    second: Clock Death Animation_44
+  - first:
+      213: 5773039600775436047
+    second: Clock Death Animation_45
+  - first:
+      213: 456644810620453118
+    second: Clock Death Animation_46
+  - first:
+      213: -3651405093305600593
+    second: Clock Death Animation_47
+  - first:
+      213: 5564082492522987417
+    second: Clock Death Animation_48
+  - first:
+      213: -9023381581340818972
+    second: Clock Death Animation_49
+  - first:
+      213: -735469458226948137
+    second: Clock Death Animation_50
+  - first:
+      213: -312594170105004124
+    second: Clock Death Animation_51
+  - first:
+      213: 8298396161959355232
+    second: Clock Death Animation_52
+  - first:
+      213: 4348497212844006638
+    second: Clock Death Animation_53
+  - first:
+      213: 2176386091717884601
+    second: Clock Death Animation_54
+  - first:
+      213: -5180211667765338910
+    second: Clock Death Animation_55
+  - first:
+      213: -4462385131037695821
+    second: Clock Death Animation_56
+  - first:
+      213: -6667972302358178221
+    second: Clock Death Animation_57
+  - first:
+      213: -8521977993780102213
+    second: Clock Death Animation_58
+  - first:
+      213: -8266536783056552220
+    second: Clock Death Animation_59
+  - first:
+      213: -97562840475459621
+    second: Clock Death Animation_60
+  - first:
+      213: 5413596542567644612
+    second: Clock Death Animation_61
+  - first:
+      213: 6979398120633260369
+    second: Clock Death Animation_62
+  - first:
+      213: 8476634805993987429
+    second: Clock Death Animation_63
+  - first:
+      213: -8983572459296200230
+    second: Clock Death Animation_64
+  - first:
+      213: -7223631847067574520
+    second: Clock Death Animation_65
+  - first:
+      213: 6203355739870015550
+    second: Clock Death Animation_66
+  - first:
+      213: 6554491270668017660
+    second: Clock Death Animation_67
+  - first:
+      213: -8370220581576858300
+    second: Clock Death Animation_68
+  - first:
+      213: 6998127593718613244
+    second: Clock Death Animation_69
+  - first:
+      213: 7383935256868575574
+    second: Clock Death Animation_70
+  - first:
+      213: 4360858866522159856
+    second: Clock Death Animation_71
+  - first:
+      213: 8121993419998092737
+    second: Clock Death Animation_72
+  - first:
+      213: -3984963365269900563
+    second: Clock Death Animation_73
+  - first:
+      213: 6175999556423404678
+    second: Clock Death Animation_74
+  - first:
+      213: 9177719673677779781
+    second: Clock Death Animation_75
+  - first:
+      213: -5542771188208507920
+    second: Clock Death Animation_76
+  - first:
+      213: -5322489308710683373
+    second: Clock Death Animation_77
+  - first:
+      213: 4376040789877759814
+    second: Clock Death Animation_78
+  - first:
+      213: 5569142882567829916
+    second: Clock Death Animation_79
+  - first:
+      213: 2013535159219974891
+    second: Clock Death Animation_80
+  - first:
+      213: -8398863877180141628
+    second: Clock Death Animation_81
+  - first:
+      213: -4269089125303279536
+    second: Clock Death Animation_82
+  - first:
+      213: 2978259248438438827
+    second: Clock Death Animation_83
+  - first:
+      213: 8092216631165597203
+    second: Clock Death Animation_84
+  - first:
+      213: 162987935843876638
+    second: Clock Death Animation_85
+  - first:
+      213: 6714010940931963746
+    second: Clock Death Animation_86
+  - first:
+      213: -7754581128886061101
+    second: Clock Death Animation_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1350
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Clock Death Animation_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8100
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482d3b969bfad37a0800000000000000
+      internalID: -6395762684919033212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_1
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 8100
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fe3285159829630800000000000000
+      internalID: 3932356407111970690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_2
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 8100
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ac939f6961c1db0800000000000000
+      internalID: -4819952663511053821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_3
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 8100
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4abe0eb706b71d10800000000000000
+      internalID: 2096344295933917774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_4
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 8100
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4399a086d8e284240800000000000000
+      internalID: 4776118589697202484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_5
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 8100
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cef47be5f275390800000000000000
+      internalID: -7829737343311418212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_6
+      rect:
+        serializedVersion: 2
+        x: 8100
+        y: 8100
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191f163c505b445e0800000000000000
+      internalID: -1926215704250289775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6750
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36262e0ea8f089160800000000000000
+      internalID: 7032387907291865699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_8
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 6750
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde14059a101abf50800000000000000
+      internalID: 6897843485626605277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_9
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 6750
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7260a3548251e3f30800000000000000
+      internalID: 4557103135649826343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_10
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 6750
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f26db9f603a1e6c0800000000000000
+      internalID: -4115829334084852999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_11
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 6750
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb3b636adcdc2170800000000000000
+      internalID: 8155135855790078897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_12
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 6750
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf43e6661c5c6ab50800000000000000
+      internalID: 6604183338023269628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_13
+      rect:
+        serializedVersion: 2
+        x: 8100
+        y: 6750
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6836ff5dafd8b7390800000000000000
+      internalID: -7819500219527109754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5400
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8840f57de3eb55f0800000000000000
+      internalID: -766768702511101813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_15
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 5400
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f45942dd6301af0800000000000000
+      internalID: -427781641170759916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_16
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 5400
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859c12a9538a88600800000000000000
+      internalID: 470811109232855384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_17
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 5400
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1d5ad1cf86adb40800000000000000
+      internalID: 5465796529805971942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_18
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 5400
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a13a1230377fc540800000000000000
+      internalID: 5030370357678846373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_19
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 5400
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2831b931a1faad0800000000000000
+      internalID: -2688901781008448778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_20
+      rect:
+        serializedVersion: 2
+        x: 8100
+        y: 5400
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5c3efc68ac81a20800000000000000
+      internalID: 3033397029396268479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4050
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8041f4ad5c4101240800000000000000
+      internalID: 4760327646134342664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_22
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 4050
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ed4d2dbc518ac50800000000000000
+      internalID: 6676610412736470561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_23
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 4050
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad70b8c3b7fd8ac0800000000000000
+      internalID: -3851149754793689686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_24
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 4050
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88aac57ece63d29d0800000000000000
+      internalID: -2797519402405418360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_25
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 4050
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e09464e68df7250800000000000000
+      internalID: 5944708001289539134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_26
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 4050
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e107e1335a7f0100800000000000000
+      internalID: 76414216426684898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_27
+      rect:
+        serializedVersion: 2
+        x: 8100
+        y: 4050
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e4db0c8fdcbb7e0800000000000000
+      internalID: -1748577562034090394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2700
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8240d0159909cd0800000000000000
+      internalID: -2553372415329294139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_29
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 2700
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d50fc2bb0cd3b50800000000000000
+      internalID: 6574622941176159568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_30
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 2700
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003601b541fd7b1c0800000000000000
+      internalID: -4487873225131269376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_31
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 2700
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9862bd656e3dc2d70800000000000000
+      internalID: 9019817139969402505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_32
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 2700
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380ca2f6154437630800000000000000
+      internalID: 3923554816917946499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_33
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 2700
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db04b55f11a079a0800000000000000
+      internalID: -6237308327954215977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_34
+      rect:
+        serializedVersion: 2
+        x: 8100
+        y: 2700
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a22a3185b07cb30800000000000000
+      internalID: 4307424041517591157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1350
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b6c43635d898e20800000000000000
+      internalID: 3353366786841799536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_36
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1350
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c8bc4bc29da70b0800000000000000
+      internalID: -5730028789840507898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_37
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 1350
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae05ab71eeb7dcc90800000000000000
+      internalID: -7147920771036589846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_38
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 1350
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240a004e87ebcb210800000000000000
+      internalID: 1350163414734905410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_39
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 1350
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e53ab470c88ed060800000000000000
+      internalID: 6980166832644306409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_40
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 1350
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3d01b3e9811f830800000000000000
+      internalID: 4103087803386090494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_41
+      rect:
+        serializedVersion: 2
+        x: 8100
+        y: 1350
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e618cd59cfa1dea0800000000000000
+      internalID: -5849701161580882200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547ebaba719458430800000000000000
+      internalID: 3784511427888015173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_43
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 0
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182d14fc665e3ed00800000000000000
+      internalID: 1000895771933004417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_44
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 0
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b339d2a70a0b8b0800000000000000
+      internalID: -5138430728218657982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_45
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 0
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f079b761ee4fd1050800000000000000
+      internalID: 5773039600775436047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_46
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 0
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0ce8d2904565600800000000000000
+      internalID: 456644810620453118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clock Death Animation_47
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 0
+        width: 1350
+        height: 1350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5b772e96a935dc0800000000000000
+      internalID: -3651405093305600593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 86aae70f462753043be3afe88a01c003
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1350.0,"y":1350.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Clock Death Animation_0: -6395762684919033212
+      Clock Death Animation_1: 3932356407111970690
+      Clock Death Animation_10: -4115829334084852999
+      Clock Death Animation_11: 8155135855790078897
+      Clock Death Animation_12: 6604183338023269628
+      Clock Death Animation_13: -7819500219527109754
+      Clock Death Animation_14: -766768702511101813
+      Clock Death Animation_15: -427781641170759916
+      Clock Death Animation_16: 470811109232855384
+      Clock Death Animation_17: 5465796529805971942
+      Clock Death Animation_18: 5030370357678846373
+      Clock Death Animation_19: -2688901781008448778
+      Clock Death Animation_2: -4819952663511053821
+      Clock Death Animation_20: 3033397029396268479
+      Clock Death Animation_21: 4760327646134342664
+      Clock Death Animation_22: 6676610412736470561
+      Clock Death Animation_23: -3851149754793689686
+      Clock Death Animation_24: -2797519402405418360
+      Clock Death Animation_25: 5944708001289539134
+      Clock Death Animation_26: 76414216426684898
+      Clock Death Animation_27: -1748577562034090394
+      Clock Death Animation_28: -2553372415329294139
+      Clock Death Animation_29: 6574622941176159568
+      Clock Death Animation_3: 2096344295933917774
+      Clock Death Animation_30: -4487873225131269376
+      Clock Death Animation_31: 9019817139969402505
+      Clock Death Animation_32: 3923554816917946499
+      Clock Death Animation_33: -6237308327954215977
+      Clock Death Animation_34: 4307424041517591157
+      Clock Death Animation_35: 3353366786841799536
+      Clock Death Animation_36: -5730028789840507898
+      Clock Death Animation_37: -7147920771036589846
+      Clock Death Animation_38: 1350163414734905410
+      Clock Death Animation_39: 6980166832644306409
+      Clock Death Animation_4: 4776118589697202484
+      Clock Death Animation_40: 4103087803386090494
+      Clock Death Animation_41: -5849701161580882200
+      Clock Death Animation_42: 3784511427888015173
+      Clock Death Animation_43: 1000895771933004417
+      Clock Death Animation_44: -5138430728218657982
+      Clock Death Animation_45: 5773039600775436047
+      Clock Death Animation_46: 456644810620453118
+      Clock Death Animation_47: -3651405093305600593
+      Clock Death Animation_5: -7829737343311418212
+      Clock Death Animation_6: -1926215704250289775
+      Clock Death Animation_7: 7032387907291865699
+      Clock Death Animation_8: 6897843485626605277
+      Clock Death Animation_9: 4557103135649826343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

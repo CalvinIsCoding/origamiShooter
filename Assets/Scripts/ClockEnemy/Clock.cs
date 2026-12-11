@@ -33,6 +33,8 @@ public class Clock : MonoBehaviour
     public int health;
     public bool isRed;
 
+    public GameObject deathAnimation;
+
 
     void Start()
     {
@@ -264,6 +266,7 @@ public class Clock : MonoBehaviour
     {
         clockBossObject.bossIsDead = true;
         // playerInventory.coinsBeforeMultiplier = playerInventory.coinsBeforeMultiplier + wavesSaved + 1;
+        Instantiate(deathAnimation,this.transform.position,this.transform.rotation);
 
         Destroy(this.gameObject, 0.1f); //timer is here so that when turnspritered() is called, the timescale doesn't get stuck on 0.5f
 

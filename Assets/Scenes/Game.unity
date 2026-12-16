@@ -19135,6 +19135,7 @@ Transform:
   - {fileID: 725026924}
   - {fileID: 854191269}
   - {fileID: 317351981}
+  - {fileID: 1945874835}
   - {fileID: 1098478256}
   - {fileID: 1779305364}
   - {fileID: 1303312331}
@@ -19257,9 +19258,9 @@ Transform:
   m_LocalScale: {x: 1.8058708, y: 0.47274768, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 557265192}
-  - {fileID: 775502105}
   - {fileID: 660244389}
+  - {fileID: 775502105}
+  - {fileID: 557265192}
   - {fileID: 584126469}
   - {fileID: 995034465}
   - {fileID: 269530004}
@@ -22159,6 +22160,64 @@ MonoBehaviour:
   enemiesSpawnedThisWave: 0
   fireOn: 0
   fireOccasionallyOn: 0
+--- !u!1 &1233319806
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1233319807}
+  - component: {fileID: 1233319808}
+  m_Layer: 0
+  m_Name: WaveRandomizer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1233319807
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233319806}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1390667150}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1233319808
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233319806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 906c7f37f19d59f40a06da08fb5dbf8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaveGenerator
+  randomWaves: []
+  waveSet: {fileID: 1945874834}
+  totalDifficulty: []
+  enemyDifficulty: 0
+  timeDifficulty: 0
+  enemySpawn: {fileID: 0}
+  waveNumber: 0
+  baseTime: 2
+  currentWaveTime: 0
+  baseWaveValue: 0
+  defaultWave: {fileID: 0}
+  why: {fileID: 7414918018862233218, guid: 1ddd679eb51dc7d4fa188e40c424d298, type: 3}
+  fanBoss: {fileID: 7273940842674895035, guid: 5c937243ac8da904390931a85d7ee2bc, type: 3}
+  waveSetObject: {fileID: 1945874834}
 --- !u!1 &1253400556
 GameObject:
   m_ObjectHideFlags: 0
@@ -24536,6 +24595,7 @@ Transform:
   - {fileID: 918780497}
   - {fileID: 219749672}
   - {fileID: 1277621231}
+  - {fileID: 1233319807}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1390667151
@@ -35010,6 +35070,37 @@ MonoBehaviour:
   enemiesSpawnedThisWave: 0
   fireOn: 0
   fireOccasionallyOn: 0
+--- !u!1 &1945874834
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1945874835}
+  m_Layer: 0
+  m_Name: Epilogue Waves
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1945874835
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1945874834}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 6.4541078, y: -1.6541747, z: -0.022383785}
+  m_LocalScale: {x: 1.8058708, y: 0.47274768, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 997414097}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1948236161
 GameObject:
   m_ObjectHideFlags: 0

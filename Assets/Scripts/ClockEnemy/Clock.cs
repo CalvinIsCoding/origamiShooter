@@ -47,6 +47,7 @@ public class Clock : MonoBehaviour
         fireMode = GameObject.FindAnyObjectByType<FireMode>();
         health = clockBossObject.health;
         isRed = false;
+        clockBossObject.bossIsDead = false;
     }
     void OnEnable()
     {
@@ -225,7 +226,7 @@ public class Clock : MonoBehaviour
         // otherSoundBoxFanAudioSource.PlayOneShot(injuryBoxFanAudio);
 
 
-        if (health <= 0)
+        if (health <= 0 && clockBossObject.bossIsDead == false)
         {
 
             Die();

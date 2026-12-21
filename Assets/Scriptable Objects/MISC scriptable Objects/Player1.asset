@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Player1
   m_EditorClassIdentifier: 
   title: Player 1
-  coins: 0
-  lives: 2
-  coinsBeforeMultiplier: 277
-  multiplier: 0
+  coins: 147
+  lives: -95
+  coinsBeforeMultiplier: 0
+  multiplier: 6.5000725
   multiplierMultiplier: 1
   multiplierAdder: 0
   downgradesPurchased: 0
@@ -49,8 +49,7 @@ MonoBehaviour:
   fireSwitchMagnetStrengthDefault: 1
   currentModifiers:
   - rid: -2
-  currentShopItems:
-  - {fileID: 11400000, guid: 8de77361b7d759b40a43441e69ec84a3, type: 2}
+  currentShopItems: []
   references:
     version: 2
     RefIds:

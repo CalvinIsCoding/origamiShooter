@@ -127,6 +127,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1bad3d867168f2344a28810701cb3ed2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClockDeath
-  deathCircle: {fileID: 6662986287942126951, guid: 840f9256e43516542adf40fc3490c46c, type: 3}
+  whiteDeathCircle: {fileID: 6662986287942126951, guid: 840f9256e43516542adf40fc3490c46c, type: 3}
+  blackDeathCircle: {fileID: 4958650500866978034, guid: 1d309cb79618c6f4cb4376fdaf955677, type: 3}
+  clockCamera: {fileID: 0}
   delay: 0.2
   animationTime: 0
+  clock: {fileID: 0}
+  clockSprite: {fileID: 0}
+  fireActivator: {fileID: 0}
+  playerInventory: {fileID: 11400000, guid: eabdbcf78547cb74a9f7a6f97205755a, type: 2}
+  cameraShake: {fileID: 0}
+  victoryMenu: {fileID: 0}
+  findObjectsInactive: 1

@@ -7,10 +7,14 @@ public class ExpandingCircle : MonoBehaviour
     public SpriteRenderer circleSprite;
     public GameObject circleObject;
     public Color circleColor;
+    public float scaleDuration = 2.5f;
+    public float endScale = 20f;
+    public float fadeDuration = 5f;
+    public float fadeValue = 0f;
     void Start()
     {
-        circleObject.transform.DOScale(20f, 2.5f);
-        circleSprite.DOFade(0f, 5f);
+        circleObject.transform.DOScale(endScale, scaleDuration);
+        circleSprite.DOFade(fadeValue, fadeDuration);
         
     }
 

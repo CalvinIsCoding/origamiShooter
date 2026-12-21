@@ -337,7 +337,7 @@ GameObject:
   - component: {fileID: 8886906334985646227}
   m_Layer: 8
   m_Name: Clock Enemy
-  m_TagString: Untagged
+  m_TagString: Clock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -479,7 +479,7 @@ MonoBehaviour:
   clockBossObject: {fileID: 11400000, guid: 50d94fd2285a45c43acea0434288a605, type: 2}
   health: 0
   isRed: 0
-  deathCircle: {fileID: 6662986287942126951, guid: 840f9256e43516542adf40fc3490c46c, type: 3}
+  deathAnimation: {fileID: 462636934963857935, guid: 19ada9831ad5ee84a83dd28acfeb1a49, type: 3}
 --- !u!50 &6061646906125024020
 Rigidbody2D:
   serializedVersion: 5

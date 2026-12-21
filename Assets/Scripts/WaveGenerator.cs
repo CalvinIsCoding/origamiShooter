@@ -16,14 +16,26 @@ public class WaveGenerator : MonoBehaviour
     public float currentWaveTime;
     public float baseWaveValue;
     public Wave defaultWave;
-    public GameObject why;
+    public GameObject[] enemies = new GameObject[5];
     public GameObject fanBoss;
+    public List<GameObject> bosses = new List<GameObject>();
     public GameObject waveSetObject;
+    public bool spawnBoss;
     void Start()
     {
+        spawnBoss = false;
         for (int i = 0; i < 10; i++)
         {
-            fillWave(1, false, 1, createGameObjectWithWave(waveSetObject,i));
+            if(i%3  == 2)
+            {
+                spawnBoss = true;
+            }
+            else
+            {
+                spawnBoss = false;
+            }
+            fillWave(1, spawnBoss, 1.5f / (i + 1f), createGameObjectWithWave(waveSetObject, i));
+
         }
     }
 
@@ -59,11 +71,33 @@ public class WaveGenerator : MonoBehaviour
     {
         //Wave wave = new Wave();
         Wave wave = waveContainer.GetComponent<Wave>();
+        int chanceLeft = 100;
+        int chance = 0;
        
         if (wave != null) 
         {
-            wave.enemy[0] = why;
-            wave.enemyTypeSpawnChances[0] = 100;
+            for(int i = 0; i < enemies.Length; i++)
+            {
+                chance = Random.Range(1, 200 / enemies.Length);
+                Debug.Log("chance" + chance);
+                Debug.Log("chanceLeft" + chanceLeft);
+                wave.enemy[i] = enemies[Random.Range(0,enemies.Length)];
+                
+                if(chanceLeft >= chance)
+                {
+                    wave.enemyTypeSpawnChances[i] = chance;
+                    chanceLeft = chanceLeft - chance;
+                }
+                else
+                {
+                    wave.enemyTypeSpawnChances[i] = chanceLeft;
+                    chanceLeft = 0;
+                   // break;
+                }
+                
+               
+            }
+            
             wave.spawnEventChances[0] = 0;
             wave.spawnEventChances[1] = 0;
             wave.spawnEventChances[2] = 0;
@@ -73,7 +107,10 @@ public class WaveGenerator : MonoBehaviour
 
             if (addBoss)
             {
-                wave.enemyGroups[0] = fanBoss;
+                wave.enemyGroups.Add(bosses[Random.Range(0, bosses.Count)]);
+                wave.enemyGroupSpawnLocation.Add(new Vector2 (0, 0));
+                wave.enemyGroupSpawnTiming.Add(Random.Range(0.5f, 2.5f)); 
+
             }
             return wave;
         }
@@ -84,6 +121,7 @@ public class WaveGenerator : MonoBehaviour
         
 
     }
+    
     public void addWavesToWaveSet(GameObject waveContainer, GameObject waveSetContainer)
     {
         

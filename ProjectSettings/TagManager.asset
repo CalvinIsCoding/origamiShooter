@@ -12,6 +12,7 @@ TagManager:
   - Global Light
   - Wave Set
   - timerUI
+  - Clock
   layers:
   - Default
   - TransparentFX

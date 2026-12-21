@@ -269,8 +269,10 @@ public class Clock : MonoBehaviour
         // playerInventory.coinsBeforeMultiplier = playerInventory.coinsBeforeMultiplier + wavesSaved + 1;
         Instantiate(deathAnimation,this.transform.position,this.transform.rotation);
 
-        Destroy(this.gameObject, 0.1f); //timer is here so that when turnspritered() is called, the timescale doesn't get stuck on 0.5f
-
+        // Destroy(this.gameObject, 0.1f); //timer is here so that when turnspritered() is called, the timescale doesn't get stuck on 0.5f
+        enemyMode = false;
+       this.clockSprite.enabled = false;
+        this.GetComponentInChildren<SpriteRenderer>().enabled = false;
     }
 
 

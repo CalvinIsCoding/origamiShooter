@@ -56,10 +56,11 @@ public class ClockDeath : MonoBehaviour
             playerInventory.currentShopItems.RemoveAll(shopItem => shopItem is SoFlameThrower);
         }
         clockCamera.Priority = 0;
-        victoryMenu.SetActive(true);
-        yield return new WaitForSeconds(1f);
         clockSprite.enabled = true;
         clockSprite.GetComponentInChildren<SpriteRenderer>().enabled = true;
+        victoryMenu.SetActive(true);
+        yield return new WaitForSecondsRealtime(1f);
+      
         fireActivator.transform.position = new Vector2(0, 0);
 
 

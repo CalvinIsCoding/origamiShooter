@@ -32,7 +32,7 @@ public class FontSwap : MonoBehaviour
         {
             //Debug.Log("changing font" + testFontSwap.font.name);
             testFontSwap.font = tMP_FontAssets[i];
-            yield return new WaitForSeconds(0.1f);
+            yield return new WaitForSecondsRealtime(0.1f);
         }
         started = false;
     }

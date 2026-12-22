@@ -107,3 +107,8 @@ MonoBehaviour:
   circleSprite: {fileID: 1166539989911071588}
   circleObject: {fileID: 6662986287942126951}
   circleColor: {r: 0, g: 0, b: 0, a: 0}
+  scaleDuration: 1.5
+  endScale: 20
+  fadeDuration: 5
+  fadeValue: 0
+  shrink: 0
